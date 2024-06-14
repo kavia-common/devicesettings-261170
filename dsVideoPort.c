@@ -510,7 +510,7 @@ static uint32_t dsGetHdmiMode(dsVideoPortResolution_t *resolution)
  * @return    Error Code.
  * @retval    ::dsError_t
  */
-dsError_t  dsSetResolution(intptr_t handle, dsVideoPortResolution_t *resolution, bool persist)
+dsError_t  dsSetResolution(intptr_t handle, dsVideoPortResolution_t *resolution)
 {
 	/* Auto Select uses 720p. Should be converted to dsVideoPortResolution_t = 720p in DS-VOPConfig, not here */
                 printf("Inside dsSetResolution\n");
